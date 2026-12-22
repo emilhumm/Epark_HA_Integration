@@ -1,2 +1,5 @@
 # Home Assistant's test harness for custom integrations (pins a matching homeassistant version)
 pytest-homeassistant-custom-component==0.13.375
+# the harness does not pin this; 10.x breaks its Bluetooth fixture. Keep it at the version the pinned homeassistant
+# expects (homeassistant/package_constraints.txt), and update it together with the line above
+habluetooth==7.1.2
